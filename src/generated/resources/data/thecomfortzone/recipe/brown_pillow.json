@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "thecomfortzone:pillows",
+  "ingredients": [
+    {
+      "tag": "thecomfortzone:pillows"
+    },
+    {
+      "tag": "c:dyes/brown"
+    }
+  ],
+  "result": {
+    "id": "thecomfortzone:brown_pillow",
+    "count": 1
+  }
+}
