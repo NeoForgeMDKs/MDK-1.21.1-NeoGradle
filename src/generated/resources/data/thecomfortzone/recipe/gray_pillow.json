@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "thecomfortzone:pillows",
+  "ingredients": [
+    {
+      "tag": "thecomfortzone:pillows"
+    },
+    {
+      "tag": "c:dyes/gray"
+    }
+  ],
+  "result": {
+    "id": "thecomfortzone:gray_pillow",
+    "count": 1
+  }
+}
