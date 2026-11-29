@@ -1,8 +1,0 @@
-{
-  "parent": "thecomfortzone:block/pillow",
-  "textures": {
-    "bottom": "thecomfortzone:block/pink_pillow_bottom",
-    "side": "thecomfortzone:block/pink_pillow",
-    "top": "thecomfortzone:block/pink_pillow_top"
-  }
-}
